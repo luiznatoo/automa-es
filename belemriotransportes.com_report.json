@@ -1,0 +1,37 @@
+{
+    "dominio": "belemriotransportes.com",
+    "dns": {
+        "A": [
+            "186.202.153.30"
+        ],
+        "AAAA": [],
+        "MX": [
+            "20 mx.b.locaweb.com.br.",
+            "10 mx.core.locaweb.com.br.",
+            "20 mx.jk.locaweb.com.br.",
+            "20 mx.a.locaweb.com.br."
+        ],
+        "NS": [
+            "ns3.locaweb.com.br.",
+            "ns1.locaweb.com.br.",
+            "ns2.locaweb.com.br."
+        ],
+        "TXT": [
+            "\"v=spf1 include:_spf.locaweb.com.br ?all\""
+        ],
+        "SOA": [
+            "ns1.locaweb.com.br. hostmaster.locaweb.com.br. 2022031001 3600 600 1209600 3600"
+        ]
+    },
+    "http": {
+        "erro": "HTTPSConnectionPool(host='belemriotransportes.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1000)')))"
+    },
+    "ssl": {
+        "erro": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1000)"
+    },
+    "whois": {
+        "registrador": "GoDaddy.com, LLC",
+        "criacao": "[datetime.datetime(2015, 1, 15, 20, 21, 48, tzinfo=tzoffset('UTC', 0)), datetime.datetime(2015, 1, 15, 15, 21, 48, tzinfo=tzoffset('UTC', 0))]",
+        "expiracao": "[datetime.datetime(2027, 1, 15, 20, 21, 48, tzinfo=tzoffset('UTC', 0)), datetime.datetime(2027, 1, 15, 15, 21, 48, tzinfo=tzoffset('UTC', 0))]"
+    }
+}

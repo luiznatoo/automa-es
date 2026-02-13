@@ -1,0 +1,84 @@
+{
+    "dominio": "telium.com.br",
+    "dns": {
+        "A": [
+            "200.201.133.99"
+        ],
+        "AAAA": [
+            "2804:138:800:d133::99"
+        ],
+        "MX": [
+            "15 filtro02.telium.com.br.",
+            "10 filtro.telium.com.br.",
+            "20 rr-mx.telium.com.br."
+        ],
+        "NS": [
+            "ns3.telium.com.br.",
+            "ns6.telium.com.br.",
+            "ns2.telium.com.br.",
+            "ns1.telium.com.br."
+        ],
+        "TXT": [
+            "\"google-site-verification=bYjamASF0jSjBFuwZHYzOiK4KufHZmRpHqktN33mBro\"",
+            "\"google-site-verification=Q14v51W2OVnRc4w7dXhmUBLnk1AZshNhy0oBUt79SUc\"",
+            "\"google-site-verification=OxmzoxVhdpgD0kt1ta8YdyZMT5lF2AkmIakjuE0Tqw4\"",
+            "\"v=spf1 a mx include:spf.telium.com.br include:telspf.telium.com.br include:sendgrid.net -all\""
+        ],
+        "SOA": [
+            "telium.com.br. postmaster.telium.com.br. 2026021204 10800 3600 604800 14400"
+        ]
+    },
+    "http": {
+        "status": 200,
+        "tempo_resposta": 4.454106,
+        "server": "nginx"
+    },
+    "ssl": {
+        "emitido_para": [
+            [
+                [
+                    "commonName",
+                    "*.telium.com.br"
+                ]
+            ]
+        ],
+        "emitido_por": [
+            [
+                [
+                    "countryName",
+                    "GB"
+                ]
+            ],
+            [
+                [
+                    "stateOrProvinceName",
+                    "Greater Manchester"
+                ]
+            ],
+            [
+                [
+                    "localityName",
+                    "Salford"
+                ]
+            ],
+            [
+                [
+                    "organizationName",
+                    "Sectigo Limited"
+                ]
+            ],
+            [
+                [
+                    "commonName",
+                    "Sectigo RSA Domain Validation Secure Server CA"
+                ]
+            ]
+        ],
+        "valido_ate": "May 28 23:59:59 2026 GMT"
+    },
+    "whois": {
+        "registrador": null,
+        "criacao": "[datetime.datetime(2004, 1, 19, 0, 0, tzinfo=datetime.timezone.utc), datetime.datetime(2006, 5, 16, 0, 0, tzinfo=datetime.timezone.utc)]",
+        "expiracao": "2028-01-19 00:00:00+00:00"
+    }
+}
